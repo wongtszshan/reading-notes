@@ -767,7 +767,7 @@
       '<div class="panel" style="margin-bottom:24px"><div class="stack">' +
       '<div class="form-group"><label class="label" for="enText">粘贴英文句子或段落 *</label>' +
       '<textarea class="textarea" id="enText" rows="4" placeholder="Paste a sentence from the news…"></textarea>' +
-      '<small class="help">一次一段就好，太长的段落翻起来会累。建议 1～3 句。</small></div>' +
+      '<small class="help">复制新闻里的一段就好，几句都可以。长段落可以在第 2 步逐句找主干。</small></div>' +
       '<div class="form-row">' +
       '<div class="form-group"><label class="label" for="enSource">出处（选填）</label><input class="field" id="enSource" placeholder="例如 BBC、Reuters、The Economist"></div>' +
       '<div class="form-group"><label class="label" for="enUrl">原文链接（选填）</label><input class="field" id="enUrl" inputmode="url" placeholder="https://"></div>' +
