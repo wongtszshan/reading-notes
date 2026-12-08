@@ -1,6 +1,17 @@
-# 知间 · 读书笔记
+# Dog-Ear 折角 · 读书笔记 + 每日英语翻译
 
-微信读书负责阅读，ChatGPT / Claude 负责讨论，**知间**负责整理、回顾和将笔记保存到 GitHub。
+微信读书负责阅读，ChatGPT / Claude 负责讨论，**Dog-Ear 折角**负责整理、回顾和将笔记保存到 GitHub。
+
+## 英语翻译练习（v2.0 新增）
+
+- 句子池：刷新闻时把值得翻译的英文段落存进来，每天随机抽 1～5 句
+- 点词查义：离线英汉词典（`dict/`，由 [ECDICT](https://github.com/skywind3000/ECDICT) 精简而来，MIT 许可），可朗读、加入生词本；可选查英英释义（dictionaryapi.dev）
+- 先自己翻译，再复制“翻译纠错提示词”到外部 AI；谷歌翻译对照按钮在写完自己的翻译后才可用
+- 复制“整理提示词”，把 AI 返回的 JSON 粘贴回来，保存为收获卡
+- 复习：生词在原句里回想（1/2/4/7/15/30/60 天间隔）、回译练习（看中文说英文）
+- 数据：`data/english/pool.json`、`index.json`、`vocab.json`、`entries/<id>.json`
+
+**升级到 v2.0 需要重新部署 Worker**：`worker/src/index.js` 新增了 `data/english/` 路径白名单，请把最新代码复制到 Cloudflare Worker 并部署。
 
 ## 已实现
 

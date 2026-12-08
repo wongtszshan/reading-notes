@@ -1,11 +1,12 @@
 {
-  "name": "知间 · 读书笔记",
-  "short_name": "知间",
+  "name": "Dog-Ear 折角",
+  "short_name": "Dog-Ear",
+  "description": "读书笔记与每日英语翻译练习",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#f8f6f1",
-  "theme_color": "#f8f6f1",
+  "background_color": "#F2EFE8",
+  "theme_color": "#F2EFE8",
   "icons": [
     {
       "src": "./assets/icon-192.png",

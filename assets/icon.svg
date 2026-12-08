@@ -1,10 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512">
-<rect width="512" height="512" rx="106" fill="#214c43"/>
-<rect x="21" y="21" width="470" height="470" rx="92" fill="none" stroke="#52796a" stroke-width="3"/>
-<text x="256" y="296" text-anchor="middle" fill="#fff5de" font-family="Noto Serif CJK SC, Songti SC, serif" font-size="248" font-weight="600">知</text>
-<g fill="none" stroke="#dfbf7c" stroke-width="12" stroke-linecap="round" stroke-linejoin="round">
-<path d="M124 359 Q188 333 256 378 Q324 333 388 359 V418 Q314 397 256 445 Q198 397 124 418 Z"/>
-<path d="M256 378 V445"/>
-</g>
-<g fill="none" stroke="#a5bfae" stroke-width="4" stroke-linecap="round"><path d="M150 379 Q188 367 218 387"/><path d="M294 387 Q326 367 362 379"/></g>
+  <!-- Dog-Ear app icon: a page with a folded corner on a warm yellow tile -->
+  <rect width="512" height="512" rx="112" fill="#F6C23E"/>
+  <g transform="rotate(-6 256 270)">
+    <path d="M132 112 H318 L392 186 V412 H132 Z" fill="#FAF8F3" stroke="#161616" stroke-width="14" stroke-linejoin="round"/>
+    <path d="M318 112 V186 H392 Z" fill="#EC5B2B" stroke="#161616" stroke-width="14" stroke-linejoin="round"/>
+    <g stroke="#161616" stroke-width="14" stroke-linecap="round">
+      <path d="M176 232 H340"/>
+      <path d="M176 282 H340"/>
+      <path d="M176 332 H276"/>
+    </g>
+    <path d="M176 186 H262" stroke="#2F7BD6" stroke-width="22" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(402 382)" stroke="#EF7FB1" stroke-width="16" stroke-linecap="round">
+    <path d="M0 -40 V40"/>
+    <path d="M-35 -20 L35 20"/>
+    <path d="M-35 20 L35 -20"/>
+  </g>
 </svg>

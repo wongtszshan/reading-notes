@@ -1,7 +1,94 @@
 <!doctype html>
-<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><meta name="theme-color" content="#f8f6f1"><meta name="description" content="读书笔记 · 用自己的话理解世界"><link rel="icon" href="./assets/icon.svg?v=2" type="image/svg+xml"><link rel="icon" href="./assets/icon-192.png?v=2" sizes="192x192" type="image/png"><link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=2"><link rel="manifest" href="./manifest.webmanifest?v=2"><link rel="stylesheet" href="./assets/style.css?v=1.2.4"><title>知间 · 读书笔记</title></head>
-<body><div id="app">
-<header class="topbar"><div class="top-inner"><button id="brand" class="brand" type="button"><span class="logo">知</span><span>知间 <small>READING NOTES</small></span></button><nav class="nav" aria-label="主导航"><button class="nav-btn active" data-view="library">书架</button><button class="nav-btn" data-view="notes">知识卡</button><button class="nav-btn" data-view="review">复习</button></nav><button id="settingsBtn" class="icon-btn" aria-label="设置" title="设置">⚙</button></div></header>
-<main class="shell"><div id="notice" class="notice" role="status" hidden></div><section id="mainView"></section></main>
-<div id="modalRoot"></div><footer class="footer">知间 · 思考先于记录 · 数据存于 GitHub</footer>
-</div><script src="./config.js?v=1.1.1"></script><script src="./assets/app.js?v=1.2.5" defer></script></body></html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#F2EFE8" />
+    <meta name="description" content="Dog-Ear 折角 · 读书笔记与每日英语翻译" />
+    <link rel="icon" href="./assets/icon.svg?v=3" type="image/svg+xml" />
+    <link rel="icon" href="./assets/icon-192.png?v=3" sizes="192x192" type="image/png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=3" />
+    <link rel="manifest" href="./manifest.webmanifest?v=3" />
+    <link rel="stylesheet" href="./assets/style.css?v=2.0.0" />
+    <title>Dog-Ear 折角</title>
+  </head>
+  <body>
+    <!-- Splash screen: shown once per browser session -->
+    <div id="splash" class="splash" aria-hidden="true">
+      <div class="splash-inner">
+        <img class="splash-icon" src="./assets/icon.svg?v=3" alt="" width="88" height="88" />
+        <div class="splash-word">
+          <span class="b-pink">D</span><span class="b-yellow">O</span><span class="b-orange">G</span>
+          <span class="b-dash">-</span>
+          <span class="b-blue">E</span><span class="b-stone">A</span><span class="b-pink">R</span>
+        </div>
+        <p class="splash-tag">+ reading · translating · keeping</p>
+        <p class="splash-sub">折角 · 读过的，都留个记号</p>
+      </div>
+    </div>
+    <script>
+      (function () {
+        var splash = document.getElementById("splash");
+        var seen = false;
+        try {
+          seen = sessionStorage.getItem("dogear-splash") === "1";
+          sessionStorage.setItem("dogear-splash", "1");
+        } catch (e) {}
+        if (seen) {
+          splash.remove();
+          return;
+        }
+        setTimeout(function () {
+          splash.classList.add("is-hiding");
+          setTimeout(function () {
+            splash.remove();
+          }, 450);
+        }, 1500);
+      })();
+    </script>
+
+    <div id="app">
+      <header class="topbar">
+        <div class="top-inner">
+          <button id="brand" class="brand" type="button" aria-label="Dog-Ear 首页">
+            <img class="logo" src="./assets/icon.svg?v=3" alt="" width="40" height="40" />
+            <span class="brand-name">Dog-Ear<small>折角</small></span>
+          </button>
+          <div class="top-meta">
+            <span>PERSONAL NOTEBOOK</span>
+            <span>READING &amp; ENGLISH</span>
+          </div>
+          <nav class="nav" aria-label="主导航">
+            <button class="nav-btn active" data-view="library">书架</button>
+            <button class="nav-btn" data-view="notes">知识卡</button>
+            <button class="nav-btn" data-view="review">复习</button>
+            <button class="nav-btn nav-en" data-view="english">英语</button>
+          </nav>
+          <button id="settingsBtn" class="icon-btn" aria-label="设置" title="设置">
+            <span class="icon-btn-text">设置</span>
+            <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true">
+              <path
+                d="M4 7h16M4 12h16M4 17h16"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+              />
+            </svg>
+          </button>
+        </div>
+      </header>
+      <main class="shell">
+        <div id="notice" class="notice" role="status" hidden></div>
+        <section id="mainView"></section>
+      </main>
+      <div id="modalRoot"></div>
+      <footer class="footer">
+        <span>COLLECTING · READING · TRANSLATING</span>
+        <span>Dog-Ear 折角 · 数据存于 GitHub</span>
+      </footer>
+    </div>
+    <script src="./config.js?v=1.1.1"></script>
+    <script src="./assets/app.js?v=2.0.0" defer></script>
+    <script src="./assets/english.js?v=2.0.0" defer></script>
+  </body>
+</html>
