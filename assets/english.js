@@ -401,6 +401,13 @@
     window.scrollTo(0, 0);
   }
 
+  // Let draft boxes grow with their content, so long drafts stay fully visible.
+  function autoGrow(box) {
+    const minHeight = Number(box.getAttribute("rows") || 3) * 30 + 26;
+    box.style.height = "auto";
+    box.style.height = Math.max(box.scrollHeight + 4, minHeight) + "px";
+  }
+
   function tokenize(text) {
     return String(text).split(/([A-Za-z][A-Za-z'’\-]*[A-Za-z]|[A-Za-z])/);
   }
@@ -895,7 +902,7 @@
       '<section class="step"><div class="step-badge">2</div><div class="step-body">' +
       "<h2>找主干（选填）</h2>" +
       '<p class="hint">长句先抓骨架：谁 + 做了什么。修饰成分先放一边。</p>' +
-      '<textarea class="textarea" id="enMain" data-field="mainClause" rows="2" placeholder="例如：The government … announced … a plan">' +
+      '<textarea class="textarea" id="enMain" data-field="mainClause" rows="6" placeholder="例如：The government … announced … a plan">' +
       esc(e.mainClause) +
       "</textarea>" +
       "</div></section>" +
@@ -903,7 +910,7 @@
       '<section class="step"><div class="step-badge">3</div><div class="step-body">' +
       "<h2>写下你的翻译</h2>" +
       '<p class="hint">不看任何译文，按你的理解翻。翻得不顺也没关系，错的地方才是要学的地方。</p>' +
-      '<textarea class="textarea" id="enMine" data-field="myTranslation" rows="4" placeholder="我的翻译……">' +
+      '<textarea class="textarea" id="enMine" data-field="myTranslation" rows="7" placeholder="我的翻译……">' +
       esc(e.myTranslation) +
       "</textarea>" +
       "</div></section>" +
@@ -1158,6 +1165,7 @@
     let body;
     if (state.tab === "practice") {
       el.innerHTML = viewPractice();
+      el.querySelectorAll("textarea[data-field], textarea[data-final]").forEach(autoGrow);
       return;
     }
     if (state.tab === "pool") body = viewPool();
@@ -1316,6 +1324,7 @@
       return;
     }
     if (!e) return;
+    if (t.dataset.field || t.dataset.final) autoGrow(t);
     if (t.dataset.field) {
       const hadTranslation = !!e.myTranslation.trim();
       e[t.dataset.field] = t.value;
