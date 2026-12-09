@@ -1,0 +1,57 @@
+{
+  "id": "6ab970da-314a-4b51-8fc0-ae9583682bf1",
+  "poolId": "",
+  "text": "Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State—and having at the end of that time been kidnapped and sold into Slavery, where I remained, until happily rescued in the month of January 1853, after a bondage of twelve years—it has been suggested that an account of my life and fortunes would not be uninteresting to the public.",
+  "source": "",
+  "url": "",
+  "words": [
+    {
+      "word": "freeman",
+      "surface": "freeman",
+      "phonetic": "'fri:mәn",
+      "zh": "n. 自由民, 公民, 正会员\n[法] 自由民, 公民, 有公民权的人"
+    },
+    {
+      "word": "liberty",
+      "surface": "liberty",
+      "phonetic": "'libәli",
+      "zh": "n. 自由, 特权, 许可, 冒失\n[法] 自由, 自由权, 自由区域"
+    },
+    {
+      "word": "kidnapped",
+      "surface": "kidnapped",
+      "phonetic": "",
+      "zh": "[电影]历劫孤星"
+    },
+    {
+      "word": "slavery",
+      "surface": "Slavery",
+      "phonetic": "'sleivәri",
+      "zh": "n. 奴隶的身分, 奴隶状态, 奴隶制度\n[法] 奴隶制度, 奴役, 苦役"
+    },
+    {
+      "word": "blessing",
+      "surface": "blessings",
+      "phonetic": "'blesiŋ",
+      "zh": "n. 祝福"
+    },
+    {
+      "word": "bondage",
+      "surface": "bondage",
+      "phonetic": "'bɒndidʒ",
+      "zh": "n. 奴役, 束缚\n[法] 束缚, 监禁, 奴隶"
+    }
+  ],
+  "mainClause": "这个抓主干还是不太会。你给我打个样",
+  "myTranslation": "我出生的时候是一个自由人。超过三十年的时间我在这个自由的国度享受着祝福。时间结束后我被诱拐和卖去当奴隶。我在那一直停留，直到1853 年一月我有幸被营救，被奴役了十二年，有人建议我  我的生活的报告和命运对公众来说 会是有趣的",
+  "final": {
+    "reference": "我生而自由，在自由州里过了三十多年自由人的日子，后来却被人绑架、卖作奴隶，这一陷就是十二年，直到 1853 年 1 月才侥幸获救。正因有这样的经历，有人劝我把自己的身世和遭遇写下来，说读者或许会感兴趣。",
+    "mistakes": "1. a free State：误作“自由的国度”。State 大写指美国的州，free State 是“自由州”（不允许蓄奴的州），与“蓄奴州”相对。\n2. an account of my life and fortunes：误拆成“我的生活的报告 / 和命运”。正确分组是 an account of [my life and fortunes]，意为“对我的生平和遭遇的记述”，life 和 fortunes 都受 account 管。\n3. 整句逻辑：漏掉因果关系。Having… 那一大段交代原因和背景：正因为经历特殊，所以有人建议写出来。\n4. would not be uninteresting：误作“会是有趣的”。这是双重否定，语气克制谦虚，意为“或许不会让人觉得乏味，可能有些兴趣”。\n5. 复述时把“享有自由”说成“过着幸福的生活”：原文只强调他是自由人，没说生活是否幸福。\n6. 复述时说“让大众知道奴隶的处境”：这是自己的推断。原文只说讲述“我个人”的经历，公众或许会感兴趣。要分清原文和引申。\n7.（表达）blessings 译成“祝福”不妥，应为“福分、好处”。\n8.（表达）“时间结束后”生硬，改为“三十多年后”或“在那之后”。\n9.（表达）kidnap 译“诱拐”不准，应为“绑架、劫持”。\n10.（表达）“我在那一直停留”改为“从此身陷奴役”。",
+    "structure": "抓主干：先盖住破折号之间的内容和 Having… 分词短语，再找带时态的谓语 has been suggested 和它的主语 it。\n主干：it has been suggested that …（有人提出……）。it 是形式主语，真正的内容是 that 从句：an account would not be uninteresting to the public（一篇记述对公众不会无趣）。of my life and fortunes 修饰 account。\n前置分词短语（暗含主语“我”，交代背景和原因）：\n- Having been born a freeman：生来是自由人\n- and for more than thirty years enjoyed the blessings of liberty in a free State：在自由州享有自由的福分三十余年\n- having at the end of that time been kidnapped and sold into Slavery：之后被绑架、卖为奴隶\n- where I remained：从此身陷其中（where 指奴役状态）\n- until happily rescued in January 1853：直到 1853 年 1 月幸运获救\n- after a bondage of twelve years：此时已被奴役十二年（修饰 rescued）\n注意：分词短语的逻辑主语是 I，主句主语却是 it，属于“悬垂分词”。19 世纪文章里很常见，读时在心里补上“由于我……”即可。",
+    "wordNotes": "freeman：自由人，强调非奴隶的身份，与 slave 相对\nliberty：自由，偏指人身和政治上的自由权利\nblessings：福分、恩惠、好处（不是常见义“祝福”）；the blessings of liberty 即“自由带来的种种福分”\nkidnapped：被绑架、被劫持\nSlavery：奴隶制、奴役状态；sold into slavery 即“被卖为奴”\nbondage：奴役、当奴隶的身份和处境（常见义是“束缚”）；a bondage of twelve years 即“十二年的奴役”",
+    "chunks": "it has been suggested that… — 有人提出（建议）……，不点明是谁，语气客观正式 — It has been suggested that the meeting be moved to Friday.\nnot un-（形容词）— 双重否定，语气克制、带保留 — The film was not unenjoyable.\nbe sold into slavery — 被卖为奴 — He was kidnapped and sold into slavery.\nthe blessings of liberty — 自由带来的福分 — They enjoyed the blessings of liberty for many years."
+  },
+  "status": "done",
+  "createdAt": "2026-12-09T07:44:36.825Z",
+  "updatedAt": "2026-12-09T08:17:11.477Z"
+}
