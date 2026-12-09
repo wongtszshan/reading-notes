@@ -1,0 +1,69 @@
+{
+  "id": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+  "poolId": "",
+  "text": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+  "source": "",
+  "url": "",
+  "words": [
+    {
+      "word": "bacteria",
+      "surface": "bacteria",
+      "phonetic": "bæk'tiәriә",
+      "zh": "pl. 细菌\n[医] 细菌, [无芽胞]杆菌"
+    },
+    {
+      "word": "infection",
+      "surface": "infections",
+      "phonetic": "in'fekʃәn",
+      "zh": "n. 传染, 影响, 传染病\n[医] 传染, 感染"
+    },
+    {
+      "word": "investigating",
+      "surface": "investigating",
+      "phonetic": "",
+      "zh": "[法] 调查, 调查研究, 审查"
+    },
+    {
+      "word": "incorporated",
+      "surface": "incorporated",
+      "phonetic": "in'kɔ:pәreitid",
+      "zh": "a. 根据法律组成的公司, 公司\n[法] 组成法人组织的, 法人的, 合并的"
+    },
+    {
+      "word": "surgical",
+      "surface": "surgical",
+      "phonetic": "'sә:dʒikl",
+      "zh": "a. 外科的, 外科医生的, 手术上的\nn. 外科病例, 外科病房, 外科手术"
+    },
+    {
+      "word": "implant",
+      "surface": "implants",
+      "phonetic": "im'plɑ:nt",
+      "zh": "vt. 深植, 灌输, 嵌入\nn. 植入物, 植入管"
+    },
+    {
+      "word": "gaining",
+      "surface": "gaining",
+      "phonetic": "'^einiŋ",
+      "zh": "n. 增进单向开槽；单向开槽"
+    },
+    {
+      "word": "antibiotics",
+      "surface": "antibiotics",
+      "phonetic": "",
+      "zh": "n. 抗生学；抗生素"
+    }
+  ],
+  "mainClause": "1.病毒 (自然捕杀和杀死细菌）可以变成一个有力的保护   对抗感染  伴随  手术室 .  \n2.Flinders大学的国际研究团队  研究   如何 把这些病毒组合在手术的  嵌入用来阻止危险的病毒 站稳脚跟\n3.即使 当抗生素 无效的时候",
+  "myTranslation": "病毒的自然捕杀和杀死细菌的能力可以成为出对抗术后感染的有力保护。Flinders大学都国际研究团队研究如何把这些病毒组合起来植入到手术当中用来阻止危险的细菌在手术里站稳脚跟，即使抗生素无效的时候也可以发挥作用",
+  "final": {
+    "reference": "有一类病毒天生就会「猎杀」细菌，它们有望成为预防术后感染的利器。一支由弗林德斯大学牵头的国际研究团队，正在探索如何把这类病毒整合进外科植入物，让危险细菌无从立足，哪怕抗生素已经不管用。",
+    "mistakes": "1. surgical implants 不是「手术」，而是「外科植入物」：implants 在这里是名词，指手术时放进人体并留在体内的实物（如人工关节、骨钉、钢板、心脏支架）。病毒是放进这些实物里，不是放进手术过程里。\n2. incorporate A into B 是「把 A 融入 / 整合进 B」：意思是把病毒放进植入物里，不是把病毒彼此「组合起来」。\n3. led by Flinders University 是「由弗林德斯大学牵头」：团队是国际性的，弗林德斯大学是领头的一方，不是「弗林德斯大学的团队」。\n4. gaining a foothold 原文没有说地点：不要加「在手术里」，直接说「阻止细菌站稳脚跟」即可。\n5. 第一句的主语是 Viruses（病毒本身），不是「病毒的能力」；that naturally hunt and kill bacteria 只是说明是哪一种病毒。\n6. could become 表示推测，意思是「有望 / 可能成为」，不是「有能力成为」。\n7. following surgery 中的 following 是介词，等于 after，意思是「手术之后」；不是「伴随」，surgery 也不是「手术室」。\n8. 目的是「预防」：原文强调不让细菌扎根，在感染发生之前就拦住它，比「对抗感染」更准确。\n9.（表达）错别字：「成为出」应为「成为」，「大学都」应为「大学的」，「术手后」应为「术后」；拆主干时把「细菌」误写成「病毒」，要分清。\n10.（表达）「也可以发挥作用」是自己补的话，原文没有，直译时可以不加。",
+    "structure": "第一句\n主干：Viruses could become a defense（病毒可能成为一种防御手段）\n· that naturally hunt and kill bacteria：定语从句，修饰 Viruses，说明是「天生会猎杀细菌的」病毒\n· powerful：修饰 defense，「强有力的」\n· against infections：说明防的是什么，「对抗感染」\n· following surgery：修饰 infections，「手术之后的」（following = after）\n\n第二句\n主干：A team is investigating how…（一个团队正在研究如何……）\n· An international … of researchers：说明这是一个由研究人员组成的国际团队\n· led by Flinders University：过去分词短语，修饰 team，「由弗林德斯大学牵头的」\n· how these viruses could be incorporated into surgical implants：宾语从句，是研究的内容，用了被动语态（病毒被融入植入物）\n· to prevent dangerous bacteria from gaining a foothold：表示目的，「为了阻止危险细菌站稳脚跟」\n· even when antibiotics are ineffective：让步状语，「即使抗生素无效也能起作用」",
+    "wordNotes": "bacteria：细菌（复数，单数是 bacterium）\ninfections：感染（病例），加 s 指一次次的感染\ninvestigating：研究、探究（科研语境，不是警方的「调查」）\nincorporated：（被）融入、整合进，固定用法 incorporate A into B（另有「成立公司」的意思，这里不用）\nsurgical：外科的、手术用的\nimplants：植入物（名词；动词 implant 才是「植入」）\ngaining：获得，这里用在固定说法 gain a foothold 里，意思是「站稳脚跟、立足」\nantibiotics：抗生素\n补充：这种专门猎杀细菌的病毒，学术上通常叫噬菌体（bacteriophage），原文没有出现这个词",
+    "chunks": "gain a foothold — 站稳脚跟、立足 — The company is trying to gain a foothold in the Asian market.（这家公司正努力在亚洲市场站稳脚跟。）\nprevent A from doing B — 阻止 A 做 B — A good lid prevents the coffee from losing its aroma.（好的盖子能防止咖啡香气散失。）"
+  },
+  "status": "done",
+  "createdAt": "2026-12-09T02:13:44.817Z",
+  "updatedAt": "2026-12-09T03:44:37.801Z"
+}
