@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "words": [
+    {
+      "word": "bacteria",
+      "phonetic": "bæk'tiәriә",
+      "zh": "pl. 细菌\n[医] 细菌, [无芽胞]杆菌",
+      "surface": "bacteria",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    },
+    {
+      "word": "infection",
+      "phonetic": "in'fekʃәn",
+      "zh": "n. 传染, 影响, 传染病\n[医] 传染, 感染",
+      "surface": "infections",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    },
+    {
+      "word": "investigating",
+      "phonetic": "",
+      "zh": "[法] 调查, 调查研究, 审查",
+      "surface": "investigating",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    },
+    {
+      "word": "incorporated",
+      "phonetic": "in'kɔ:pәreitid",
+      "zh": "a. 根据法律组成的公司, 公司\n[法] 组成法人组织的, 法人的, 合并的",
+      "surface": "incorporated",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    },
+    {
+      "word": "surgical",
+      "phonetic": "'sә:dʒikl",
+      "zh": "a. 外科的, 外科医生的, 手术上的\nn. 外科病例, 外科病房, 外科手术",
+      "surface": "surgical",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    },
+    {
+      "word": "implant",
+      "phonetic": "im'plɑ:nt",
+      "zh": "vt. 深植, 灌输, 嵌入\nn. 植入物, 植入管",
+      "surface": "implants",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    },
+    {
+      "word": "gaining",
+      "phonetic": "'^einiŋ",
+      "zh": "n. 增进单向开槽；单向开槽",
+      "surface": "gaining",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    },
+    {
+      "word": "antibiotics",
+      "phonetic": "",
+      "zh": "n. 抗生学；抗生素",
+      "surface": "antibiotics",
+      "context": "Viruses that naturally hunt and kill bacteria could become a powerful defense against infections following surgery. An international team of researchers led by Flinders University is investigating how these viruses could be incorporated into surgical implants to prevent dangerous bacteria from gaining a foothold, even when antibiotics are ineffective.",
+      "entryId": "d585a558-12d1-4f39-87bc-7e39ffb437ff",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T03:44:43.315Z"
+    }
+  ]
+}
