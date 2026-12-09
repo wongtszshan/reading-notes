@@ -26,7 +26,8 @@ function allowPath(path) {
     path === "data/books.json" ||
     /^data\/books\/[a-zA-Z0-9-]{8,80}\/(?:book\.json|cover\.jpg|notes\/[a-zA-Z0-9-]{8,80}\.json)$/.test(path) ||
     // English practice (Dog-Ear v2): sentence pool, entry index, vocabulary, one file per entry.
-    /^data\/english\/(?:pool|index|vocab)\.json$/.test(path) ||
+    // bookworms.json: Oxford Bookworms reading checklist (书虫打卡).
+    /^data\/english\/(?:pool|index|vocab|bookworms)\.json$/.test(path) ||
     /^data\/english\/entries\/[a-zA-Z0-9-]{8,80}\.json$/.test(path)
   );
 }

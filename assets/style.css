@@ -1056,7 +1056,7 @@ code {
 
 .en-blocks {
   display: grid;
-  grid-template-columns: repeat(5, minmax(0, 1fr));
+  grid-template-columns: repeat(6, minmax(0, 1fr));
   border: 1.5px solid var(--ink);
   margin-bottom: 30px;
 }
@@ -1132,6 +1132,165 @@ code {
 }
 .en-block.c-stone {
   background: var(--stone);
+}
+.en-block.c-ink {
+  background: var(--ink);
+  color: var(--paper);
+}
+.en-block.c-ink.is-active::after {
+  background: var(--yellow);
+}
+
+/* Oxford Bookworms checklist (书虫打卡) */
+.bw-head {
+  margin-bottom: 18px;
+}
+
+.bw-levels {
+  display: flex;
+  gap: 8px;
+  overflow-x: auto;
+  padding-bottom: 6px;
+  margin-bottom: 18px;
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: thin;
+}
+
+.bw-level {
+  flex: 0 0 auto;
+  min-height: 44px;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 14px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--card);
+  font-weight: 800;
+  font-size: 14px;
+}
+
+.bw-level-count {
+  font-size: 12px;
+  font-weight: 700;
+  color: var(--ink-2);
+}
+
+.bw-level.is-active {
+  background: var(--yellow);
+}
+
+.bw-panel {
+  background: var(--card);
+  border: 1.5px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 20px;
+}
+
+.bw-panel-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px 16px;
+  flex-wrap: wrap;
+  font-size: 14px;
+  color: var(--ink-2);
+}
+
+.bw-panel-title {
+  font-size: 20px;
+  color: var(--ink);
+}
+
+.bw-progress-text {
+  font-weight: 800;
+  color: var(--ink);
+}
+
+.bw-bar {
+  height: 10px;
+  margin: 12px 0 6px;
+  border: 1.5px solid var(--ink);
+  border-radius: 999px;
+  background: var(--paper);
+  overflow: hidden;
+}
+
+.bw-bar span {
+  display: block;
+  height: 100%;
+  background: var(--pink);
+  transition: width 0.3s;
+}
+
+.bw-group {
+  margin: 22px 0 10px;
+  font-size: 15px;
+  font-weight: 900;
+}
+
+.bw-list {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px 14px;
+}
+
+.bw-book {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 48px;
+  padding: 8px 12px;
+  border: 1px solid var(--line-soft);
+  border-radius: var(--radius);
+  background: var(--paper-2);
+  text-align: left;
+  min-width: 0;
+}
+
+.bw-book:hover {
+  border-color: var(--ink);
+}
+
+.bw-box {
+  flex: 0 0 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1.5px solid var(--ink);
+  border-radius: 4px;
+  background: var(--card);
+  font-weight: 900;
+  font-size: 16px;
+}
+
+.bw-title {
+  flex: 1;
+  min-width: 0;
+  font-size: 15px;
+  font-weight: 600;
+  overflow-wrap: anywhere;
+}
+
+.bw-date {
+  flex: 0 0 auto;
+  font-size: 12px;
+  color: var(--muted);
+}
+
+.bw-book.is-done {
+  background: #fdeef5;
+  border-color: var(--pink);
+}
+
+.bw-book.is-done .bw-box {
+  background: var(--pink);
+}
+
+.bw-source {
+  margin-top: 14px;
+  font-size: 13px;
 }
 
 .en-stats {
@@ -1565,6 +1724,22 @@ code {
   .today-grid {
     grid-template-columns: 1fr 1fr;
   }
+
+  .en-blocks {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .en-block {
+    border-bottom: 1.5px solid var(--ink);
+  }
+
+  .en-block:nth-child(3n) {
+    border-right: 0;
+  }
+
+  .en-block:nth-last-child(-n + 3) {
+    border-bottom: 0;
+  }
 }
 
 @media (max-width: 760px) {
@@ -1718,10 +1893,26 @@ code {
     border-right: 0;
   }
 
-  .en-block:last-child {
-    grid-column: 1 / -1;
+  .en-block:nth-child(3n),
+  .en-block:nth-last-child(-n + 3) {
+    border-right: 1.5px solid var(--ink);
+    border-bottom: 1.5px solid var(--ink);
+  }
+
+  .en-block:nth-child(2n) {
+    border-right: 0;
+  }
+
+  .en-block:nth-last-child(-n + 2) {
     border-bottom: 0;
-    min-height: 90px;
+  }
+
+  .bw-list {
+    grid-template-columns: 1fr;
+  }
+
+  .bw-panel {
+    padding: 16px;
   }
 
   .today-grid {

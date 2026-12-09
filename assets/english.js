@@ -26,7 +26,10 @@
     index: "data/english/index.json",
     vocab: "data/english/vocab.json",
     entry: (id) => "data/english/entries/" + id + ".json",
+    books: "data/english/bookworms.json",
   };
+  const BW = window.DogEarBookworms || { levels: [] };
+  const BW_LEVEL_KEY = "dogear-bookworms-level";
   const DAILY_KEY = "dogear-daily-count";
   const INTERVALS = [1, 2, 4, 7, 15, 30, 60];
   const esc = D.esc;
@@ -47,6 +50,12 @@
     review: null,
     vocabSearch: "",
     root: null,
+    // Oxford Bookworms reading checklist (书虫打卡)
+    books: null,
+    booksLoading: false,
+    booksError: "",
+    booksOutdated: false,
+    booksSaving: Promise.resolve(),
   };
 
   /* ---------------------------------------------------------
@@ -247,6 +256,8 @@
       state.entries = entries;
       state.vocab = vocab;
       state.loaded = true;
+      // The reading checklist loads on its own so a missing Worker rule never blocks practice.
+      if (state.books === null && !state.booksLoading) loadBooks().then(() => render());
     } catch (err) {
       state.error = err.message;
       state.workerOutdated = /Invalid path/i.test(err.message);
@@ -662,6 +673,7 @@
       ["words", "c-orange", "W", "WORDS", "生词本", state.vocab.length + " 个词"],
       ["review", "c-blue", "R", "REVIEW", "复习", due + " 个到期"],
       ["log", "c-stone", "L", "LOG", "练习记录", state.entries.length + " 条"],
+      ["books", "c-ink", "B", "BOOKWORMS", "书虫打卡", (state.books ? state.books.length : "–") + " / " + bwTotal() + " 本"],
     ];
     return (
       '<div class="en-blocks">' +
@@ -1130,6 +1142,189 @@
     );
   }
 
+  /* ---------------------------------------------------------
+     Oxford Bookworms checklist (书虫打卡)
+     One file: data/english/bookworms.json
+       { version: 1, read: [{ key, level, title, doneAt }] }
+     A book counts as read when its key is in the list.
+     --------------------------------------------------------- */
+
+  function bwKey(levelId, title) {
+    return levelId + "|" + title;
+  }
+
+  function bwTotal() {
+    return BW.levels.reduce((n, l) => n + l.fiction.length + l.factfiles.length, 0);
+  }
+
+  function bwLevel() {
+    let id = "s2";
+    try {
+      id = localStorage.getItem(BW_LEVEL_KEY) || id;
+    } catch {}
+    return BW.levels.find((l) => l.id === id) || BW.levels[0];
+  }
+
+  function bwDone(levelId) {
+    const set = new Map((state.books || []).map((b) => [b.key, b]));
+    return (title) => set.get(bwKey(levelId, title));
+  }
+
+  function bwLevelCount(level) {
+    const done = bwDone(level.id);
+    const all = level.fiction.concat(level.factfiles);
+    return { done: all.filter((t) => done(t)).length, total: all.length };
+  }
+
+  async function loadBooks() {
+    state.booksLoading = true;
+    state.booksError = "";
+    state.booksOutdated = false;
+    try {
+      state.books = await readList(PATHS.books, "read");
+    } catch (err) {
+      state.booksError = err.message;
+      state.booksOutdated = /Invalid path/i.test(err.message);
+    } finally {
+      state.booksLoading = false;
+    }
+  }
+
+  // Tick or untick one book. Writes are queued so fast taps never clash.
+  function toggleBook(levelId, title, btn) {
+    const key = bwKey(levelId, title);
+    const was = (state.books || []).find((b) => b.key === key);
+    if (was && !confirm("取消「" + title + "」的打卡吗？完成日期会一起删除。")) return;
+    const record = { key, level: levelId, title, doneAt: D.now() };
+    // Show the change right away, then save.
+    state.books = was ? state.books.filter((b) => b.key !== key) : [...(state.books || []), record];
+    render();
+    state.booksSaving = state.booksSaving.then(async () => {
+      try {
+        state.books = await update(PATHS.books, "read", (list) => {
+          const rest = list.filter((b) => b.key !== key);
+          return was ? rest : [...rest, record];
+        });
+        D.msg(was ? "已取消打卡：" + title : "读完啦 ✓ " + title);
+      } catch (err) {
+        D.msg("保存失败，已恢复原状态：" + err.message, true);
+        state.books = null;
+        await loadBooks();
+      }
+      render();
+    });
+  }
+
+  function viewBooks() {
+    if (state.books === null) {
+      if (state.booksError) {
+        return state.booksOutdated
+          ? '<div class="panel worker-help"><h2 class="section-title">还差一步：更新 Cloudflare Worker</h2>' +
+              '<p class="sub">书虫打卡的记录保存在 <code>data/english/bookworms.json</code>，现在的 Worker 还不允许读写这个文件。' +
+              "请把仓库里 <code>worker/src/index.js</code> 的最新代码复制到 Cloudflare Worker，点击部署，然后回来刷新。</p>" +
+              '<div class="actions"><button class="btn" data-en="booksreload">已更新，重新读取</button></div></div>'
+          : '<div class="empty"><h3>打卡记录暂时读取失败</h3><p>' +
+              esc(state.booksError) +
+              '</p><button class="btn" data-en="booksreload">重新读取</button></div>';
+      }
+      if (!state.booksLoading) loadBooks().then(() => render());
+      return '<div class="empty">正在读取打卡记录…</div>';
+    }
+
+    const level = bwLevel();
+    const total = bwTotal();
+    const done = bwDone(level.id);
+    const chips = BW.levels
+      .map((l) => {
+        const c = bwLevelCount(l);
+        return (
+          '<button class="bw-level' +
+          (l.id === level.id ? " is-active" : "") +
+          '" data-en="booklevel" data-level="' +
+          esc(l.id) +
+          '"><span class="bw-level-name">' +
+          esc(l.label) +
+          '</span><span class="bw-level-count">' +
+          c.done +
+          "/" +
+          c.total +
+          "</span></button>"
+        );
+      })
+      .join("");
+
+    const list = (titles, kind) =>
+      titles.length
+        ? '<h3 class="bw-group">' +
+          kind +
+          ' <small class="muted">' +
+          titles.filter((t) => done(t)).length +
+          " / " +
+          titles.length +
+          "</small></h3>" +
+          '<div class="bw-list">' +
+          titles
+            .map((t) => {
+              const rec = done(t);
+              return (
+                '<button class="bw-book' +
+                (rec ? " is-done" : "") +
+                '" data-en="booktoggle" data-level="' +
+                esc(level.id) +
+                '" data-title="' +
+                esc(t) +
+                '" aria-pressed="' +
+                (rec ? "true" : "false") +
+                '"><span class="bw-box" aria-hidden="true">' +
+                (rec ? "✓" : "") +
+                '</span><span class="bw-title">' +
+                esc(t) +
+                "</span>" +
+                (rec ? '<span class="bw-date">' + esc(localDay(rec.doneAt)) + "</span>" : "") +
+                "</button>"
+              );
+            })
+            .join("") +
+          "</div>"
+        : "";
+
+    const c = bwLevelCount(level);
+    const pct = c.total ? Math.round((c.done / c.total) * 100) : 0;
+    return (
+      '<div class="bw-head"><div><h2 class="section-title" style="margin:0">牛津书虫 · 读完一本打个勾</h2>' +
+      '<p class="sub" style="margin:6px 0 0">总共读完 <b>' +
+      (state.books || []).length +
+      "</b> / " +
+      total +
+      " 本。建议从 Stage 2 开始；每页生词超过 2 个就降一级，几乎没有生词就升一级。</p></div></div>" +
+      '<div class="bw-levels" role="tablist">' +
+      chips +
+      "</div>" +
+      '<div class="bw-panel"><div class="bw-panel-head"><div><b class="bw-panel-title">' +
+      esc(level.label) +
+      "</b> · " +
+      level.headwords.toLocaleString("en") +
+      " 词 · CEFR " +
+      esc(level.cefr) +
+      '</div><div class="bw-progress-text">' +
+      c.done +
+      " / " +
+      c.total +
+      " 本</div></div>" +
+      '<div class="bw-bar"><span style="width:' +
+      pct +
+      '%"></span></div>' +
+      list(level.fiction, "故事 Fiction") +
+      list(level.factfiles, "非虚构 Factfiles") +
+      "</div>" +
+      '<p class="muted bw-source">书目来自 <a href="' +
+      esc(BW.source) +
+      '" target="_blank" rel="noopener">牛津大学出版社书虫页面 ↗</a>（' +
+      esc(BW.checkedAt) +
+      " 整理），以后出版社有新书可能不在这里。</p>"
+    );
+  }
+
   function viewWorkerHelp() {
     return (
       '<div class="panel worker-help"><h2 class="section-title">还差一步：更新 Cloudflare Worker</h2>' +
@@ -1172,6 +1367,7 @@
     else if (state.tab === "words") body = viewWords();
     else if (state.tab === "review") body = viewReview();
     else if (state.tab === "log") body = viewLog();
+    else if (state.tab === "books") body = viewBooks();
     else body = viewToday();
     el.innerHTML = heroHtml() + statsHtml() + blocks() + body;
   }
@@ -1298,6 +1494,20 @@
         break;
       case "savereview":
         await saveReview();
+        break;
+      case "booklevel":
+        try {
+          localStorage.setItem(BW_LEVEL_KEY, btn.dataset.level);
+        } catch {}
+        render();
+        break;
+      case "booktoggle":
+        toggleBook(btn.dataset.level, btn.dataset.title, btn);
+        break;
+      case "booksreload":
+        state.books = null;
+        state.booksError = "";
+        render();
         break;
     }
   }
