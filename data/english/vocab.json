@@ -2,6 +2,72 @@
   "version": 1,
   "words": [
     {
+      "word": "freeman",
+      "phonetic": "'fri:mәn",
+      "zh": "n. 自由民, 公民, 正会员\n[法] 自由民, 公民, 有公民权的人",
+      "surface": "freeman",
+      "context": "Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State—and having at the end of that time been kidnapped and sold into Slavery, where I remained, until happily rescued in the month of January 1853, after a bondage of twelve years—it has been suggested that an account of my life and fortunes would not be uninteresting to the public.",
+      "entryId": "6ab970da-314a-4b51-8fc0-ae9583682bf1",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T08:17:16.406Z"
+    },
+    {
+      "word": "liberty",
+      "phonetic": "'libәli",
+      "zh": "n. 自由, 特权, 许可, 冒失\n[法] 自由, 自由权, 自由区域",
+      "surface": "liberty",
+      "context": "Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State—and having at the end of that time been kidnapped and sold into Slavery, where I remained, until happily rescued in the month of January 1853, after a bondage of twelve years—it has been suggested that an account of my life and fortunes would not be uninteresting to the public.",
+      "entryId": "6ab970da-314a-4b51-8fc0-ae9583682bf1",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T08:17:16.406Z"
+    },
+    {
+      "word": "kidnapped",
+      "phonetic": "",
+      "zh": "[电影]历劫孤星",
+      "surface": "kidnapped",
+      "context": "Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State—and having at the end of that time been kidnapped and sold into Slavery, where I remained, until happily rescued in the month of January 1853, after a bondage of twelve years—it has been suggested that an account of my life and fortunes would not be uninteresting to the public.",
+      "entryId": "6ab970da-314a-4b51-8fc0-ae9583682bf1",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T08:17:16.406Z"
+    },
+    {
+      "word": "slavery",
+      "phonetic": "'sleivәri",
+      "zh": "n. 奴隶的身分, 奴隶状态, 奴隶制度\n[法] 奴隶制度, 奴役, 苦役",
+      "surface": "Slavery",
+      "context": "Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State—and having at the end of that time been kidnapped and sold into Slavery, where I remained, until happily rescued in the month of January 1853, after a bondage of twelve years—it has been suggested that an account of my life and fortunes would not be uninteresting to the public.",
+      "entryId": "6ab970da-314a-4b51-8fc0-ae9583682bf1",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T08:17:16.406Z"
+    },
+    {
+      "word": "blessing",
+      "phonetic": "'blesiŋ",
+      "zh": "n. 祝福",
+      "surface": "blessings",
+      "context": "Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State—and having at the end of that time been kidnapped and sold into Slavery, where I remained, until happily rescued in the month of January 1853, after a bondage of twelve years—it has been suggested that an account of my life and fortunes would not be uninteresting to the public.",
+      "entryId": "6ab970da-314a-4b51-8fc0-ae9583682bf1",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T08:17:16.406Z"
+    },
+    {
+      "word": "bondage",
+      "phonetic": "'bɒndidʒ",
+      "zh": "n. 奴役, 束缚\n[法] 束缚, 监禁, 奴隶",
+      "surface": "bondage",
+      "context": "Having been born a freeman, and for more than thirty years enjoyed the blessings of liberty in a free State—and having at the end of that time been kidnapped and sold into Slavery, where I remained, until happily rescued in the month of January 1853, after a bondage of twelve years—it has been suggested that an account of my life and fortunes would not be uninteresting to the public.",
+      "entryId": "6ab970da-314a-4b51-8fc0-ae9583682bf1",
+      "box": 0,
+      "due": "2026-12-09",
+      "addedAt": "2026-12-09T08:17:16.406Z"
+    },
+    {
       "word": "bacteria",
       "phonetic": "bæk'tiәriә",
       "zh": "pl. 细菌\n[医] 细菌, [无芽胞]杆菌",
